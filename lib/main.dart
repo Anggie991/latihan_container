@@ -36,9 +36,24 @@ class MyHome extends StatelessWidget {
         child: Countainer(
           width: 150,
           height: 150,
+          textAlign: TextAlign.center,
+          margin: const EdgeInsets.only(top:20, left:20),
+          Padding: const EdgeInsets.all(20),
           decoration: BoxDecoration(
-            color: Colors.blue,
+            gradient: const LinearGradient(
+              colors: [Colors.red, Colors.black],
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+            ),
             borderRadius: BorderRadius.circular(20),
+            boder: Border.all(
+              color: Colors.white,
+              width: 4,
+            ),
+            image: const DecorationImage(
+              image: NetworkImage('assets/images/download.png'),
+              fit: BoxFit.cover,
+            ),
             boxShadow: [
               BoxShadow(
                 color: Colors.grey.withOpacity(0.5),
