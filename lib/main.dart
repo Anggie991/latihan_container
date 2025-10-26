@@ -36,7 +36,7 @@ class MyHome extends StatelessWidget {
         child: Countainer(
           width: 150,
           height: 150,
-          textAlign: TextAlign.center,
+          Alignment: Alignment.center,
           margin: const EdgeInsets.only(top:20, left:20),
           Padding: const EdgeInsets.all(20),
           decoration: BoxDecoration(
@@ -44,25 +44,32 @@ class MyHome extends StatelessWidget {
               colors: [Colors.red, Colors.black],
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
-            ),
+        ),
             borderRadius: BorderRadius.circular(20),
             boder: Border.all(
               color: Colors.white,
               width: 4,
             ),
+
             image: const DecorationImage(
               image: NetworkImage('assets/images/download.png'),
               fit: BoxFit.cover,
             ),
-            boxShadow: [
-              BoxShadow(
-                color: Colors.grey.withOpacity(0.5),
-                spreadRadius: 5,
-                blurRadius: 7,
-                offset: const Offset(0, 3),
-              ),
-            ],
+          ),
+            transform: Matrix4.rotationZ(0.1),
+            child: const Text(
+            "Ini adalah widget Container",
+              style: TextStyle(
+              fontSize: 20,
+              color: Colors.white,
+              fontWeight: FontWeight.bold,
+              backgroundColor: Colors.black54,
+            ),
+              textAlign: TextAlign.center,
+            ),
           ),
         ),
       ),
     ),
+  }
+}
