@@ -27,10 +27,11 @@ class MyHome extends StatelessWidget {
         title: const Text('Latihan Container'),
         backgroundColor: Colors.red,
         actions: const [
-          Icon(Icons.search),
-          SizedBox(width: 20),
           Icon(Icons.person),
           SizedBox(width: 10),
+          Icon(Icons.account_tree),
+          Icon(Icons.ac_unit),
+          SizedBox(width: 20),
         ],
       ),
 
