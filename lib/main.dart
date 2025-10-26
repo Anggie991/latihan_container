@@ -58,7 +58,7 @@ class MyHome extends StatelessWidget {
 
           transform: Matrix4.rotationZ(0.1),
           child: const Text(
-            "Ini adalah widget Container",
+            "Latihan Bikin Container",
             style: TextStyle(
               fontSize: 20,
               color: Colors.white,
