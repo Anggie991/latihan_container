@@ -55,9 +55,11 @@ class MyHome extends StatelessWidget {
               image: NetworkImage('assets/images/download.png'),
               fit: BoxFit.cover,
             ),
+
           ),
-            transform: Matrix4.rotationZ(0.1),
-            child: const Text(
+
+          transform: Matrix4.rotationZ(0.1),
+          child: const Text(
             "Ini adalah widget Container",
               style: TextStyle(
               fontSize: 20,
