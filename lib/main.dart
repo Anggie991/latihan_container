@@ -48,7 +48,7 @@ class MyHome extends StatelessWidget {
               end: Alignment.bottomRight,
             ),
             borderRadius: BorderRadius.circular(20),
-            boder: Border.all(color: Colors.white, width: 4),
+            border: Border.all(color: Colors.white, width: 4),
             image: const DecorationImage(
               image: AssetImage('assets/images/download.png'),
               fit: BoxFit.cover,
